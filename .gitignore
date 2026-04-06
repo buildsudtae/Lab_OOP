@@ -1,0 +1,33 @@
+# โฟลเดอร์ของ NetBeans และไฟล์ที่คอมไพล์แล้ว
+build/
+dist/
+nbproject/
+test/
+.vscode/
+.metals/
+
+# ไฟล์ตั้งค่าโปรเจกต์ของ NetBeans
+build.xml
+manifest.mf
+
+# ไฟล์คลาส
+*.class
+
+# ไฟล์บีบอัด
+*.zip
+*.rar
+*.tar
+*.gz
+
+# ไฟล์ข้อมูล
+*.dat
+file
+*.log
+
+# ไฟล์รูปภาพ (บล็อกทั้งหมด แต่อนุญาตแค่ poring.png)
+*.png
+*.jpg
+*.gif
+*.jpeg
+!poring.png
+!**/poring.png
